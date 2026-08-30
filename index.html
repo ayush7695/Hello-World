@@ -1,0 +1,816 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ayush Agrawal | Senior Product Manager</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      background: #f7f8fa;
+      color: #172033;
+      line-height: 1.6;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    .container {
+      width: 90%;
+      max-width: 1100px;
+      margin: auto;
+    }
+
+    /* NAVBAR */
+
+    nav {
+      background: white;
+      border-bottom: 1px solid #e5e7eb;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+
+    .nav-inner {
+      height: 70px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .logo {
+      font-size: 22px;
+      font-weight: 700;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 25px;
+      font-size: 14px;
+      color: #4b5563;
+    }
+
+    .nav-links a:hover {
+      color: #111827;
+    }
+
+    /* HERO */
+
+    .hero {
+      background: white;
+      padding: 90px 0;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.5fr 1fr;
+      gap: 60px;
+      align-items: center;
+    }
+
+    .tag {
+      display: inline-block;
+      background: #eef2ff;
+      color: #3730a3;
+      padding: 7px 13px;
+      border-radius: 20px;
+      font-size: 13px;
+      margin-bottom: 18px;
+      font-weight: 600;
+    }
+
+    h1 {
+      font-size: 52px;
+      line-height: 1.1;
+      margin-bottom: 18px;
+    }
+
+    .hero h2 {
+      font-size: 23px;
+      font-weight: 500;
+      color: #4b5563;
+      margin-bottom: 20px;
+    }
+
+    .hero p {
+      color: #6b7280;
+      max-width: 650px;
+      font-size: 17px;
+    }
+
+    .buttons {
+      display: flex;
+      gap: 14px;
+      margin-top: 30px;
+      flex-wrap: wrap;
+    }
+
+    .btn {
+      padding: 12px 20px;
+      border-radius: 7px;
+      font-size: 14px;
+      font-weight: 600;
+      border: 1px solid #d1d5db;
+    }
+
+    .btn-primary {
+      background: #111827;
+      color: white;
+      border-color: #111827;
+    }
+
+    .btn-secondary {
+      background: white;
+    }
+
+    .hero-card {
+      background: #111827;
+      color: white;
+      padding: 35px;
+      border-radius: 15px;
+    }
+
+    .hero-card h3 {
+      margin-bottom: 20px;
+      font-size: 21px;
+    }
+
+    .hero-card div {
+      margin-bottom: 15px;
+      color: #d1d5db;
+      font-size: 14px;
+    }
+
+    /* SECTIONS */
+
+    section {
+      padding: 75px 0;
+    }
+
+    .section-title {
+      font-size: 30px;
+      margin-bottom: 12px;
+    }
+
+    .section-subtitle {
+      color: #6b7280;
+      margin-bottom: 35px;
+    }
+
+    /* EXPERIENCE */
+
+    .experience-card {
+      background: white;
+      padding: 30px;
+      border-radius: 12px;
+      border: 1px solid #e5e7eb;
+      margin-bottom: 25px;
+    }
+
+    .experience-header {
+      display: flex;
+      justify-content: space-between;
+      gap: 20px;
+      margin-bottom: 20px;
+    }
+
+    .experience-header h3 {
+      font-size: 20px;
+    }
+
+    .company {
+      color: #4f46e5;
+      font-weight: 600;
+      margin-top: 4px;
+    }
+
+    .date {
+      color: #6b7280;
+      font-size: 14px;
+      white-space: nowrap;
+    }
+
+    ul {
+      padding-left: 20px;
+    }
+
+    li {
+      margin-bottom: 9px;
+      color: #4b5563;
+    }
+
+    /* SKILLS */
+
+    .skills-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 18px;
+    }
+
+    .skill-card {
+      background: white;
+      border: 1px solid #e5e7eb;
+      padding: 24px;
+      border-radius: 10px;
+    }
+
+    .skill-card h3 {
+      margin-bottom: 10px;
+      font-size: 17px;
+    }
+
+    .skill-card p {
+      color: #6b7280;
+      font-size: 14px;
+    }
+
+    /* PROJECTS */
+
+    .projects-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 22px;
+    }
+
+    .project {
+      background: white;
+      border: 1px solid #e5e7eb;
+      border-radius: 12px;
+      padding: 28px;
+    }
+
+    .project h3 {
+      margin-bottom: 10px;
+    }
+
+    .project p {
+      color: #6b7280;
+      font-size: 14px;
+      margin-bottom: 18px;
+    }
+
+    .project-tags {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .project-tags span {
+      background: #f3f4f6;
+      padding: 5px 9px;
+      border-radius: 5px;
+      font-size: 12px;
+      color: #4b5563;
+    }
+
+    /* ACHIEVEMENTS */
+
+    .achievement-list {
+      background: white;
+      border: 1px solid #e5e7eb;
+      padding: 28px;
+      border-radius: 12px;
+    }
+
+    /* EDUCATION */
+
+    .education-card {
+      background: white;
+      padding: 25px;
+      border: 1px solid #e5e7eb;
+      border-radius: 10px;
+      margin-bottom: 15px;
+    }
+
+    .education-card h3 {
+      font-size: 17px;
+    }
+
+    .education-card p {
+      color: #6b7280;
+      font-size: 14px;
+    }
+
+    /* CONTACT */
+
+    .contact {
+      background: #111827;
+      color: white;
+      text-align: center;
+    }
+
+    .contact p {
+      color: #d1d5db;
+      margin: 12px 0 25px;
+    }
+
+    .contact-links {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+
+    .contact-links a {
+      border: 1px solid #4b5563;
+      padding: 10px 17px;
+      border-radius: 6px;
+      font-size: 14px;
+    }
+
+    footer {
+      background: #111827;
+      color: #9ca3af;
+      text-align: center;
+      padding: 20px;
+      font-size: 13px;
+      border-top: 1px solid #374151;
+    }
+
+    /* MOBILE */
+
+    @media (max-width: 800px) {
+
+      .nav-links {
+        display: none;
+      }
+
+      .hero {
+        padding: 60px 0;
+      }
+
+      .hero-grid {
+        grid-template-columns: 1fr;
+      }
+
+      h1 {
+        font-size: 40px;
+      }
+
+      .skills-grid,
+      .projects-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .experience-header {
+        flex-direction: column;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- NAVIGATION -->
+
+  <nav>
+    <div class="container nav-inner">
+      <div class="logo">Ayush Agrawal</div>
+
+      <div class="nav-links">
+        <a href="#about">About</a>
+        <a href="#experience">Experience</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#achievements">Achievements</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </div>
+  </nav>
+
+
+  <!-- HERO -->
+
+  <section class="hero" id="about">
+    <div class="container hero-grid">
+
+      <div>
+        <span class="tag">Senior Product Manager | Digital Banking</span>
+
+        <h1>Building products that solve real business problems.</h1>
+
+        <h2>
+          Zero-to-One Product Builds • Digital Banking • Customer Growth
+        </h2>
+
+        <p>
+          Senior Product Manager with 6 years of experience across digital
+          banking, liability products, product strategy, API integrations,
+          customer lifecycle optimization and data-driven decision making.
+          Currently building and scaling digital banking products at YES BANK.
+        </p>
+
+        <div class="buttons">
+          <a class="btn btn-primary" href="#projects">View My Work</a>
+
+          <a
+            class="btn btn-secondary"
+            href="https://www.linkedin.com/in/ayush-agrawal-187633103/"
+            target="_blank">
+            LinkedIn
+          </a>
+        </div>
+      </div>
+
+
+      <div class="hero-card">
+
+        <h3>At a Glance</h3>
+
+        <div>
+          <strong>6 Years</strong><br>
+          Product & Business Experience
+        </div>
+
+        <div>
+          <strong>₹50,000 Cr+</strong><br>
+          Liability Portfolio Exposure
+        </div>
+
+        <div>
+          <strong>Zero-to-One</strong><br>
+          Product Development
+        </div>
+
+        <div>
+          <strong>AI & GenAI</strong><br>
+          Prompt Engineering • LLM Fundamentals • AI Agents
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- EXPERIENCE -->
+
+  <section id="experience">
+
+    <div class="container">
+
+      <h2 class="section-title">Professional Experience</h2>
+
+      <p class="section-subtitle">
+        Product leadership across banking, technology and business transformation.
+      </p>
+
+
+      <div class="experience-card">
+
+        <div class="experience-header">
+
+          <div>
+            <h3>Senior Product Manager</h3>
+            <div class="company">YES BANK</div>
+          </div>
+
+          <div class="date">May 2023 – Present</div>
+
+        </div>
+
+        <ul>
+          <li>
+            Led Zero-to-One product development for affluent customers and UHNI
+            segments, improving onboarding conversion by 20%.
+          </li>
+
+          <li>
+            Led GTM strategy for IT/TeS, HNI and UHNI customers, introducing
+            discounted SaaS-based value propositions.
+          </li>
+
+          <li>
+            Scaled liability book by INR 350 Cr+ through data-driven product
+            cross-sell campaigns and targeted existing customer segments.
+          </li>
+
+          <li>
+            Optimized end-to-end onboarding journeys to improve customer
+            experience and funnel conversion.
+          </li>
+
+          <li>
+            Worked across UPI, NEFT/RTGS and digital banking ecosystems.
+          </li>
+
+          <li>
+            Drove product penetration and improved cross-sell metrics from
+            1.6 to 2.0 through Business Banking, CMS Products, TFX and POS
+            initiatives.
+          </li>
+
+          <li>
+            Led internal API integrations for premium propositions, enabling
+            seamless integration across banking platforms.
+          </li>
+
+          <li>
+            Built and automated customer lifecycle management initiatives,
+            improving onboarding, engagement and penetration.
+          </li>
+
+          <li>
+            Led Sales, Technology, Marketing and Operations teams to deliver
+            Zero-to-One product launches within aggressive timelines.
+          </li>
+
+          <li>
+            Defined BRDs, PRDs and success metrics for key initiatives across
+            ETB and NTB customers.
+          </li>
+
+          <li>
+            Worked on pricing and revenue management initiatives to improve
+            revenue realization and reduce leakage.
+          </li>
+        </ul>
+
+      </div>
+
+
+      <div class="experience-card">
+
+        <div class="experience-header">
+
+          <div>
+            <h3>Assistant Manager – Enterprise Resource Planning</h3>
+            <div class="company">Vedanta Limited</div>
+          </div>
+
+          <div class="date">Oct 2018 – Apr 2021</div>
+
+        </div>
+
+        <ul>
+
+          <li>
+            Led SAP HANA data migration, defining requirements and implementation
+            that improved data accessibility by 65%.
+          </li>
+
+          <li>
+            Reduced equipment downtime by 28% using Python-based data analytics,
+            RCA and data-driven insights.
+          </li>
+
+          <li>
+            Executed Lean Six Sigma DMAIC projects targeting quality management
+            and operational efficiency.
+          </li>
+
+          <li>
+            Owned annual budgeting, supply chain management and inventory
+            planning aligned with business goals.
+          </li>
+
+          <li>
+            Conducted risk and impact analysis using Criticality Analysis and
+            Root Cause Analysis.
+          </li>
+
+        </ul>
+
+      </div>
+
+    </div>
+
+  </section>
+
+
+  <!-- SKILLS -->
+
+  <section id="skills">
+
+    <div class="container">
+
+      <h2 class="section-title">Core Skills</h2>
+
+      <p class="section-subtitle">
+        Product, data, banking and emerging AI capabilities.
+      </p>
+
+
+      <div class="skills-grid">
+
+        <div class="skill-card">
+          <h3>Product Management</h3>
+          <p>
+            Product Strategy, Product Roadmap, Product Lifecycle Management,
+            Requirement Gathering, Funnel Analysis, Roadmap Prioritization
+          </p>
+        </div>
+
+
+        <div class="skill-card">
+          <h3>Digital Banking</h3>
+          <p>
+            Liability Products, CASA, Customer Journey Optimization,
+            Digital Banking, UPI, NEFT/RTGS, Payments & Banking Ecosystems
+          </p>
+        </div>
+
+
+        <div class="skill-card">
+          <h3>Data & Analytics</h3>
+          <p>
+            SQL, Power BI, Tableau, Python, Funnel Analytics, Data-driven
+            Decision Making and Customer Insights
+          </p>
+        </div>
+
+
+        <div class="skill-card">
+          <h3>AI & GenAI</h3>
+          <p>
+            Prompt Engineering, LLM Fundamentals, AI Use Case Design,
+            AI Agents and Generative AI Product Concepts
+          </p>
+        </div>
+
+
+        <div class="skill-card">
+          <h3>Technology & APIs</h3>
+          <p>
+            API Integrations, Platform Thinking, Internal APIs, UAT Testing,
+            Webpage Management and Digital Platforms
+          </p>
+        </div>
+
+
+        <div class="skill-card">
+          <h3>Product Tools</h3>
+          <p>
+            Jira, Confluence, A/B Testing, Agile Scrum Planning,
+            Requirement Documentation and Product Analytics
+          </p>
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+
+  <!-- PROJECTS -->
+
+  <section id="projects">
+
+    <div class="container">
+
+      <h2 class="section-title">Selected Product Work</h2>
+
+      <p class="section-subtitle">
+        Selected initiatives demonstrating product thinking and digital execution.
+      </p>
+
+
+      <div class="projects-grid">
+
+
+        <div class="project">
+
+          <h3>Digital Banking Portfolio Growth</h3>
+
+          <p>
+            Designed and executed data-driven customer cross-sell initiatives
+            to grow liability relationships and improve product penetration
+            across existing customer segments.
+          </p>
+
+          <div class="project-tags">
+            <span>Customer Growth</span>
+            <span>Liabilities</span>
+            <span>Cross-sell</span>
+            <span>Analytics</span>
+          </div>
+
+        </div>
+
+
+        <div class="project">
+
+          <h3>Zero-to-One Product Launch</h3>
+
+          <p>
+            Led product development from problem discovery and requirements
+            through GTM, stakeholder alignment and launch across Sales,
+            Technology, Marketing and Operations.
+          </p>
+
+          <div class="project-tags">
+            <span>0→1 Product</span>
+            <span>GTM</span>
+            <span>PRD</span>
+            <span>Stakeholder Management</span>
+          </div>
+
+        </div>
+
+
+        <div class="project">
+
+          <h3>Customer Onboarding Optimization</h3>
+
+          <p>
+            Identified friction points across the customer onboarding journey
+            and worked on process and product improvements to increase
+            conversion and customer experience.
+          </p>
+
+          <div class="project-tags">
+            <span>Customer Journey</span>
+            <span>Funnel</span>
+            <span>Conversion</span>
+            <span>UX</span>
+          </div>
+
+        </div>
+
+
+        <div class="project">
+
+          <h3>AI-Powered Product Concepts</h3>
+
+          <p>
+            Exploring practical applications of Generative AI, LLMs and AI
+            agents for product workflows, automation, customer support and
+            decision-making.
+          </p>
+
+          <div class="project-tags">
+            <span>GenAI</span>
+            <span>LLMs</span>
+            <span>AI Agents</span>
+            <span>Automation</span>
+          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+
+  <!-- ACHIEVEMENTS -->
+
+  <section id="achievements">
+
+    <div class="container">
+
+      <h2 class="section-title">Achievements</h2>
+
+      <p class="section-subtitle">
+        Recognition across professional and academic journey.
+      </p>
+
+
+      <div class="achievement-list">
+
+        <ul>
+
+          <li>Trendsetter of the Month – YES BANK, May 2025</li>
+
+          <li>Rising Star of the Month – YES BANK, March 2024</li>
+
+          <li>
+            CEO Kitty Award, 2nd Kaizen Award and Employee of the Month –
+            Vedanta Limited
+          </li>
+
+          <li>
+            Platinum Award – International Convention on Quality Control
+            Circles (ICQCC)
+          </li>
+
+          <li>
+            National Winner – Entrepreneurship Summit, SIBM Pune
+          </li>
+
+          <li>
+            Campus Winner – ICICI Beat the Curve
+          </li>
+
+          <li>
+            National Finalist – Business Model Competition, IIT KGP
+          </li>
+
+        </ul>
+
+      </div>
